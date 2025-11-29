@@ -1,0 +1,10 @@
+{
+    "latest": "0.1.0",
+    "versions": [
+        {
+            "version": "0.1.0",
+            "notes": "First dev build with memory HUD, freeze detection and rollback UI.",
+            "downloadUrl": "https://github.com/Doppler-stack/gomkuta-browser/releases/tag/v0.1.0"
+        }
+    ]
+}
