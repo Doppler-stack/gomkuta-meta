@@ -1,6 +1,11 @@
 {
-    "latest": "0.1.0",
+    "latest": "0.1.5",
     "versions": [
+        {
+            "version": "0.1.5",
+            "notes": "Pinned versions, HUD tweaks, Memory tuning",
+            "downloadUrl": "https://github.com/Doppler-stack/gomkuta-browser/releases/download/v0.1.5/Gomkuta.Browser_0.1.5_x64-setup.exe"
+        },        
         {
             "version": "0.1.0",
             "notes": "First dev build with memory HUD, freeze detection and rollback UI.",
